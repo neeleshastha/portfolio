@@ -2,501 +2,169 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Neelesh Asthana | Senior Full Stack Engineer</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<!-- Bootstrap CSS -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-<!-- Font Awesome -->
+<meta name="description" content="Neelesh Asthana — Senior Full Stack Developer specializing in .NET 10, Angular 22 and multi-tenant SaaS architecture.">
+<title>Neelesh Asthana | Senior Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
-
-<!-- AOS -->
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
 <style>
-:root {
-  --bg: #0b0f19;
-  --card: #131a2a;
-  --text: #e5e7eb;
-  --muted: #9ca3af;
-  --accent: #38bdf8;
-}
-body.light {
-  --bg: #f8fafc;
-  --card: #ffffff;
-  --text: #0f172a;
-  --muted: #475569;
-  --accent: #2563eb;
-}
+:root{--bg:#080d18;--surface:#101827;--surface2:#142136;--text:#edf3ff;--muted:#9aa9bd;--line:#26364d;--accent:#55d6be;--accent2:#7aa8ff;--glow:rgba(85,214,190,.15);--shadow:0 22px 65px rgba(0,0,0,.28)}
+body.light{--bg:#f4f7fb;--surface:#fff;--surface2:#edf3fa;--text:#142033;--muted:#58677b;--line:#dce5ef;--accent:#087f72;--accent2:#315fc4;--glow:rgba(8,127,114,.12);--shadow:0 18px 48px rgba(20,40,70,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 82% 0%,rgba(69,117,196,.13),transparent 32%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.7;transition:background .25s,color .25s}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1160px,calc(100% - 44px));margin:auto}.section{padding:100px 0}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent);font-size:.77rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:25px;height:1px;background:var(--accent)}h1,h2,h3,h4,.brand{font-family:"Space Grotesk",sans-serif}h2.section-heading{font-size:clamp(2rem,4vw,3rem);line-height:1.15;margin:14px 0 16px;letter-spacing:-.04em}.section-intro{max-width:760px;color:var(--muted);margin:0 0 38px}.topbar{position:fixed;inset:0 0 auto;z-index:100;background:rgba(8,13,24,.84);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.07)}body.light .topbar{background:rgba(248,250,253,.88)}.nav{height:74px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.22rem;font-weight:700;letter-spacing:-.04em}.brand span{color:var(--accent)}.navlinks{display:flex;align-items:center;gap:24px;color:var(--muted);font-size:.88rem}.navlinks a:hover{color:var(--accent)}.nav-actions{display:flex;gap:9px;align-items:center}.icon-btn,.menu-btn{border:1px solid var(--line);background:var(--surface);color:var(--text);width:40px;height:40px;border-radius:12px;cursor:pointer}.menu-btn{display:none}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 17px;border-radius:11px;font-weight:700;font-size:.9rem;border:1px solid transparent;transition:.2s}.btn-primary{background:var(--accent);color:#07151a}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px var(--glow)}.btn-outline{border-color:var(--line);color:var(--text);background:rgba(255,255,255,.025)}.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+.hero{min-height:760px;padding:145px 0 86px;display:flex;align-items:center;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:560px;height:560px;border-radius:50%;right:-120px;top:90px;background:radial-gradient(circle,var(--glow),transparent 68%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:65px;align-items:center;position:relative;z-index:1}.availability{display:inline-flex;gap:9px;align-items:center;padding:7px 13px;border:1px solid var(--line);border-radius:30px;color:var(--muted);font-size:.82rem;background:rgba(255,255,255,.025)}.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px var(--glow)}.hero h1{font-size:clamp(2.8rem,6.2vw,5.25rem);line-height:1.02;letter-spacing:-.065em;margin:26px 0 18px}.hero h1 .name{color:var(--accent)}.hero-role{font-size:clamp(1.05rem,2vw,1.3rem);font-weight:700;color:var(--text);line-height:1.5;max-width:760px}.hero-copy{max-width:670px;color:var(--muted);font-size:1.02rem;margin:19px 0 28px}.hero-buttons{display:flex;gap:11px;flex-wrap:wrap}.hero-meta{display:flex;gap:30px;flex-wrap:wrap;margin-top:37px;color:var(--muted);font-size:.84rem}.hero-meta strong{display:block;color:var(--text);font-size:1.3rem;font-family:"Space Grotesk"}.profile-card{border:1px solid var(--line);background:linear-gradient(145deg,var(--surface2),var(--surface));padding:27px;border-radius:23px;box-shadow:var(--shadow);position:relative}.profile-mark{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#08131d;font:700 2rem "Space Grotesk";margin-bottom:20px}.profile-card h3{margin:0;font-size:1.32rem}.profile-card>p{color:var(--muted);margin:5px 0 21px}.mini-list{display:grid;gap:13px}.mini-item{display:flex;gap:13px;align-items:center;color:var(--muted);font-size:.9rem}.mini-item i{color:var(--accent);width:18px;text-align:center}.tech-strip{border-block:1px solid var(--line);background:rgba(255,255,255,.018);padding:18px 0}.tech-strip-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.8rem}.tech-strip strong{color:var(--text);font-size:.9rem}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}.about-copy{color:var(--muted);font-size:1rem}.about-copy p{margin:0 0 16px}.about-facts{display:grid;grid-template-columns:1fr 1fr;gap:13px}.fact{padding:19px;border:1px solid var(--line);border-radius:15px;background:var(--surface)}.fact strong{display:block;font:700 1.7rem "Space Grotesk";color:var(--accent)}.fact span{font-size:.82rem;color:var(--muted)}
+.skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.skill-card,.content-card,.project-card,.timeline-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:var(--shadow)}.skill-card h3{font-size:1.02rem;margin:0 0 15px}.skill-card h3 i{color:var(--accent);margin-right:9px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:.81rem;padding:7px 11px;border:1px solid var(--line);background:var(--surface2);border-radius:8px;color:var(--muted)}
+.timeline{position:relative;display:grid;gap:18px}.timeline-card{position:relative;padding:25px 27px}.timeline-head{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.timeline-card h3{margin:0;font-size:1.2rem}.timeline-card .role{color:var(--accent);font-weight:700;font-size:.91rem;margin:4px 0}.date{font-size:.82rem;color:var(--muted);white-space:nowrap}.timeline-card ul,.project-card ul{padding-left:19px;margin:13px 0 0;color:var(--muted)}.timeline-card li,.project-card li{margin:5px 0}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project-card{display:flex;flex-direction:column;min-height:100%}.project-top{display:flex;align-items:flex-start;justify-content:space-between;gap:15px}.project-icon{width:47px;height:47px;border-radius:13px;background:var(--glow);display:grid;place-items:center;color:var(--accent);font-size:1.2rem}.project-type{font-size:.73rem;color:var(--accent);font-weight:700;letter-spacing:.1em;text-transform:uppercase}.project-card h3{font-size:1.35rem;margin:17px 0 8px}.project-card p{color:var(--muted);margin:0 0 12px}.project-card h4{font-size:.84rem;color:var(--text);margin:17px 0 7px}.project-card .tags{margin-top:auto;padding-top:20px}.project-card .tag{font-size:.74rem}.highlight{color:var(--text);font-weight:600}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.process-item{padding:21px;border:1px solid var(--line);border-radius:15px;background:var(--surface)}.process-item i{font-size:1.2rem;color:var(--accent)}.process-item h3{font-size:1rem;margin:12px 0 6px}.process-item p{color:var(--muted);font-size:.88rem;margin:0}
+.contact-wrap{display:grid;grid-template-columns:1fr .9fr;gap:25px}.contact-panel{padding:30px;border-radius:20px;background:var(--surface);border:1px solid var(--line)}.contact-panel h3{font-size:1.45rem;margin:0 0 9px}.contact-panel p{color:var(--muted)}.contact-list{display:grid;gap:14px;margin-top:22px}.contact-row{display:flex;align-items:center;gap:13px;color:var(--muted);overflow-wrap:anywhere}.contact-row i{width:38px;height:38px;display:grid;place-items:center;background:var(--surface2);border-radius:11px;color:var(--accent)}.contact-row a:hover{color:var(--accent)}.contact-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.socials{display:flex;gap:10px;margin-top:22px}.socials a{width:42px;height:42px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;color:var(--muted)}.socials a:hover{color:var(--accent);border-color:var(--accent)}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.83rem}.footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.floating{position:fixed;right:15px;bottom:22px;z-index:80;display:flex;flex-direction:column;gap:9px}.floating a{width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:var(--surface2);border:1px solid var(--line);color:var(--accent);box-shadow:var(--shadow)}.floating a:hover{transform:translateY(-2px)}.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.navlinks{gap:13px}.hero-grid{grid-template-columns:1fr .75fr;gap:25px}.about-grid{gap:25px}.project-grid{gap:13px}}@media(max-width:760px){.container{width:min(100% - 30px,600px)}.section{padding:76px 0}.nav{height:66px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 22px 22px;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:12px}.navlinks.open{display:flex}.navlinks a{padding:6px}.nav-actions .resume-nav{display:none}.hero{min-height:auto;padding:125px 0 65px}.hero-grid,.about-grid,.contact-wrap{grid-template-columns:1fr}.profile-card{max-width:440px}.hero-meta{gap:20px}.skill-groups,.project-grid{grid-template-columns:1fr}.process-grid{grid-template-columns:1fr 1fr}.section-intro{margin-bottom:28px}}@media(max-width:480px){.hero h1{font-size:2.8rem}.hero-role{font-size:1.02rem}.about-facts{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr}.timeline-card{padding:20px}.floating{right:9px;bottom:12px}.floating a{width:39px;height:39px}}
 
-html { scroll-behavior: smooth; }
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'Inter', sans-serif;
-  transition: all 0.3s ease;
-}
-
-section { padding: 100px 0; }
-.section-title {
-  font-size: 2.6rem;
-  font-weight: 800;
-  text-align: center;
-  margin-bottom: 60px;
-}
-
-.floating-contact {
-  position: fixed;
-  right: 0;
-  top: 40%;
-  z-index: 9999;
-}
-
-.floating-contact ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.floating-contact li {
-  margin: 10px 0;
-}
-
-.floating-contact a {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start; /* icons left aligned */
-  background: var(--card);
-  color: var(--accent);
-  padding: 12px 10px;
-  border-radius: 8px 0 0 8px;
-  width: 50px; /* collapsed width */
-  overflow: hidden;
-  text-decoration: none;
-  transition: width 0.3s ease;
-}
-
-.floating-contact a i {
-  min-width: 25px; /* icon space fixed */
-  font-size: 20px;
-  margin-right: 10px;
-}
-
-.floating-contact a span {
-  white-space: nowrap;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.floating-contact a:hover {
-  width: 180px; /* expand on hover */
-}
-
-.floating-contact a:hover span {
-  opacity: 1; /* show text */
-}
-
-/* Force buttons text & icon color to white on hover */
-.btn-primary, .btn-success {
-  color: white; /* default */
-}
-
-.btn-primary:hover, .btn-success:hover,
-.btn-primary:focus, .btn-success:focus {
-  color: white !important; /* force white on hover/focus */
-  text-decoration: none;
-}
-
-.btn-primary i, .btn-success i {
-  color: white !important; /* icons bhi white */
-}
-
-.card-ui a {
-  color: var(--accent);
-  text-decoration: none;
-  font-weight: 500;
-}
-.card-ui a:hover {
-  text-decoration: underline;
-}
-.btn {
-  color: white; /* text white */
-}
-
-.btn i {
-  margin-right: 6px; /* icon ke liye spacing */
-  color: white; /* icon bhi white */
-}
-
-
-.navbar { background: rgba(0,0,0,0.65); backdrop-filter: blur(12px); }
-.hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  background: url('back.jpg') center/cover no-repeat;
-  position: relative;
-  color: #fff;
-}
-
-.hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0,0,0,0.5); /* dark overlay for readability */
-  z-index: 0;
-}
-
-.hero h1,
-.hero p {
-  position: relative;
-  z-index: 1; /* text above overlay */
-}
-
-/* Default muted text (light mode) */
-.text-muted {
-  color: #6c757d !important; /* bootstrap default */
-}
-
-/* Dark mode override */
-body:not(.light) .text-muted {
-  color: #ffffff !important; /* night mode me white */
-}
-
-/* Optional: light mode me thoda dark gray */
-body.light .text-muted {
-  color: #475569 !important;
-}
-
-
-.card-ui { background: var(--card); border-radius: 18px; padding: 28px; box-shadow: 0 20px 40px rgba(0,0,0,0.25); height: 100%; transition: transform 0.3s; }
-.card-ui:hover { transform: translateY(-6px); }
-
-.project-card { display: flex; flex-direction: column; height: 100%; }
-.project-card p { flex-grow: 1; }
-.icon { font-size: 36px; color: var(--accent); margin-bottom: 15px; }
-
-.badge-skill { background: rgba(56,189,248,0.15); color: var(--accent); padding: 10px 18px; border-radius: 25px; margin: 6px; display: inline-block; font-size: 0.9rem; }
-.contact-icon { font-size: 20px; color: var(--accent); margin-right: 10px; }
-footer { background: var(--card); text-align: center; padding: 20px; color: var(--muted); }
-.nav-link { cursor: pointer; }
+.ownership-showcase{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:28px 0 42px}.ownership-tile{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;padding:25px;background:linear-gradient(145deg,var(--surface2),var(--surface));transition:transform .2s,border-color .2s}.ownership-tile:hover{transform:translateY(-5px);border-color:var(--accent)}.ownership-tile .number{font:700 2.4rem 'Space Grotesk',sans-serif;color:var(--accent);opacity:.65}.ownership-tile h3{margin:8px 0;font-size:1.3rem}.ownership-tile p{color:var(--muted);font-size:.9rem;margin:0 0 15px}.ownership-tile a{color:var(--accent);font-weight:700;font-size:.85rem}.ownership-tile:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2))}.project-card{scroll-margin-top:90px}@media(max-width:760px){.ownership-showcase{grid-template-columns:1fr}}
 </style>
 </head>
-
 <body>
-
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg fixed-top">
-  <div class="container">
-    <a class="navbar-brand fw-bold" href="#home">Neelesh</a>
-    <ul class="navbar-nav ms-auto align-items-center gap-3">
-      <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
-      <li class="nav-item"><a class="nav-link text-white" href="#skills">Skills</a></li>
-      <li class="nav-item"><a class="nav-link text-white" href="#experience">Experience</a></li>
-      <li class="nav-item"><a class="nav-link text-white" href="#projects">Projects</a></li>
-      <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
-      <li class="nav-item">
-        <a href="resume.pdf" download class="btn btn-primary btn-sm">Resume</a>
-      </li>
-      <li class="nav-item">
-        <button class="btn btn-outline-light btn-sm" id="themeBtn" onclick="toggleTheme()">
-          <i class="fa-solid fa-moon"></i>
-        </button>
-      </li>
-      <li class="nav-item">
-        <a href="https://www.linkedin.com/in/neelesh-asthana" target="_blank" class="btn btn-outline-info btn-sm">LinkedIn</a>
-      </li>
-    </ul>
-  </div>
+<header class="topbar"><div class="container nav">
+<a class="brand" href="#home">Neelesh<span>.</span></a>
+<nav class="navlinks" id="navlinks">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#approach">Approach</a><a href="#contact">Contact</a>
 </nav>
+<div class="nav-actions"><a class="btn btn-outline resume-nav" href="resume.pdf" download><i class="fa-regular fa-file-pdf"></i> Resume</a><button class="icon-btn" id="themeBtn" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button><button class="menu-btn" id="menuBtn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button></div>
+</div></header>
 
-<!-- HERO -->
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="hero-overlay"></div> <!-- dark overlay for readability -->
-  <div class="container" data-aos="fade-up">
-    <h1>Hi, I’m <span>Neelesh Asthana</span></h1>
-    <p class="mt-3">
-      Senior Full Stack Software Engineer <br>
-      Building scalable enterprise applications with Angular & .NET
-    </p>
-  </div>
-</section>
-
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="container">
-    <h2 class="section-title">About Me</h2>
-    <div class="card-ui col-lg-8 mx-auto text-center" data-aos="zoom-in">
-      Full-Stack Software Engineer with 3+ years of experience in designing, developing, and delivering scalable web applications. Experienced in leading teams, building products from scratch, and delivering high-quality solutions.
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="container">
-    <h2 class="section-title">Skills</h2>
-    <div class="card-ui text-center">
-      <span class="badge-skill">Angular</span>
-      <span class="badge-skill">TypeScript</span>
-      <span class="badge-skill">C#</span>
-      <span class="badge-skill">.NET Core</span>
-      <span class="badge-skill">Web API</span>
-      <span class="badge-skill">SQL Server</span>
-      <span class="badge-skill">Entity Framework</span>
-      <span class="badge-skill">Agile / JIRA</span>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="container">
-    <h2 class="section-title">Experience</h2>
-
-    <div class="card-ui mb-4" data-aos="fade-right">
-      <h5>Maivin Consulting Services Pvt. Ltd.</h5>
-      <p class="text-muted">Senior Software Engineer | Sep 2024 – Dec 2025</p>
-      <ul>
-        <li>Acted as key technical contributor & project lead across multiple client projects</li>
-        <li>Led team of 6 developers, handled requirement analysis, solution design, code reviews</li>
-        <li>Active in frontend & backend development, API integration, architecture decisions</li>
-      </ul>
-    </div>
-
-    <div class="card-ui" data-aos="fade-left">
-      <h5>Infosys Limited (Chandigarh)</h5>
-      <p class="text-muted">Software Engineer | Oct 2022 – Sep 2024</p>
-      <ul>
-        <li>Developed & maintained multiple full-stack applications using Angular, .NET Core & SQL Server</li>
-        <li>Designed new features, resolved issues, ensured seamless integration</li>
-      </ul>
-    </div>
-
-    <div class="card-ui mt-3" data-aos="fade-right">
-      <h5>Infosys Limited (Mangalore)</h5>
-      <p class="text-muted">Software Engineer Trainee | Jul 2022 – Oct 2022</p>
-      <ul>
-        <li>Hands-on full-stack development using Angular, .NET Core Web API, MySQL, Entity Framework</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="container">
-    <h2 class="section-title">Projects</h2>
-    <div class="row g-4 align-items-stretch">
-
-      <!-- Maivin Projects -->
-      <div class="col-md-4" data-aos="fade-up">
-        <div class="card-ui project-card">
-          <div class="icon"><i class="fa-solid fa-users-gear"></i></div>
-          <h5>HRMS Platform</h5>
-          <p>
-            End-to-end development of HRMS with employee master, attendance, payroll, leave workflows & document management.
-          </p>
-          <strong>Role:</strong> Technical Lead | <strong>Company:</strong> Maivin
-        </div>
-      </div>
-
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="card-ui project-card">
-          <div class="icon"><i class="fa-solid fa-chart-simple"></i></div>
-          <h5>Sales Dashboard & Analytics</h5>
-          <p>
-            Built dynamic sales dashboards with KPIs, charts & filters. Enabled stakeholders to make data-driven business decisions.
-          </p>
-          <strong>Role:</strong> Lead Developer | <strong>Company:</strong> Maivin
-        </div>
-      </div>
-
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-        <div class="card-ui project-card">
-          <div class="icon"><i class="fa-solid fa-handshake-simple"></i></div>
-          <h5>CRM System</h5>
-          <p>
-            Guided team & contributed to frontend-backend integration, feature planning & delivery for a robust CRM.
-          </p>
-          <strong>Role:</strong> Technical Lead | <strong>Company:</strong> Maivin
-        </div>
-      </div>
-
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card-ui project-card">
-          <div class="icon"><i class="fa-solid fa-plane"></i></div>
-          <h5>Travel Expense Management</h5>
-          <p>
-            Developed expense submission, approval workflows, and reporting features, ensuring accurate data handling.
-          </p>
-          <strong>Role:</strong> Lead Developer | <strong>Company:</strong> Maivin
-        </div>
-      </div>
-
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
-        <div class="card-ui project-card">
-          <div class="icon"><i class="fa-solid fa-cash-register"></i></div>
-          <h5>POS – Bill Generator</h5>
-          <p>
-            Led UI design & backend API integration for real-time billing operations in retail environments.
-          </p>
-          <strong>Role:</strong> Lead Developer | <strong>Company:</strong> Maivin
-        </div>
-      </div>
-
-      <!-- Infosys Projects -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="500">
-        <div class="card-ui project-card">
-          <div class="icon"><i class="fa-solid fa-building-columns"></i></div>
-          <h5>HR Tracking System</h5>
-          <p>
-            Managed employee records, performance tracking & payroll integration for US-based brokerage.
-          </p>
-          <strong>Role:</strong> Full Stack Developer | <strong>Company:</strong> Infosys
-        </div>
-      </div>
-
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="600">
-        <div class="card-ui project-card">
-          <div class="icon"><i class="fa-solid fa-chart-pie"></i></div>
-          <h5>Financial Investment Management</h5>
-          <p>
-            Developed investment management platform to track customer portfolios & provide analysis.
-          </p>
-          <strong>Role:</strong> Full Stack Developer | <strong>Company:</strong> Infosys
-        </div>
-      </div>
-
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="700">
-        <div class="card-ui project-card">
-          <div class="icon"><i class="fa-solid fa-cart-shopping"></i></div>
-          <h5>QuickKart – E-commerce</h5>
-          <p>
-            CRUD operations for customer registration, login, cart management & buying products.
-          </p>
-          <strong>Role:</strong> Full Stack Developer | <strong>Company:</strong> Infosys Trainee
-        </div>
-      </div>
-
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="800">
-        <div class="card-ui project-card">
-          <div class="icon"><i class="fa-solid fa-suitcase-rolling"></i></div>
-          <h5>TravelAway – Vacation Planner</h5>
-          <p>
-            CRUD-based booking system for travel packages, hotels & vehicle rentals.
-          </p>
-          <strong>Role:</strong> Full Stack Developer | <strong>Company:</strong> Infosys Trainee
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="container">
-    <h2 class="section-title">Contact</h2>
-    <div class="card-ui col-lg-6 mx-auto text-center">
-
-      <p>
-        <i class="fa-solid fa-envelope contact-icon"></i>
-        <a href="mailto:astha.neelesh@gmail.com">astha.neelesh@gmail.com</a>
-      </p>
-
-      <p>
-        <i class="fa-solid fa-phone contact-icon"></i>
-        <a href="tel:+917270037919">+91-7270037919</a>
-      </p>
-
-      <p>
-        <i class="fa-brands fa-linkedin contact-icon"></i>
-        <a href="https://www.linkedin.com/in/neelesh-asthana" target="_blank">LinkedIn Profile</a>
-      </p>
-
-      <p>
-        <i class="fa-brands fa-whatsapp contact-icon"></i>
-        <a href="https://wa.me/917270037919" target="_blank">Chat on WhatsApp</a>
-      </p>
-
-      <div class="mt-3">
-        <a href="mailto:astha.neelesh@gmail.com" class="btn btn-primary me-2">
-          <i class="fa-solid fa-envelope"></i> Email Me
-        </a>
-        <a href="https://wa.me/917270037919" target="_blank" class="btn btn-success">
-          <i class="fa-brands fa-whatsapp"></i> WhatsApp
-        </a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- Floating Contact Panel -->
-<div class="floating-contact">
-  <ul>
-    <li>
-      <a href="mailto:astha.neelesh@gmail.com" target="_blank" title="Email Me">
-        <i class="fa-solid fa-envelope"></i>
-        <span>Email</span>
-      </a>
-    </li>
-    <li>
-      <a href="https://wa.me/917270037919" target="_blank" title="Chat on WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i>
-        <span>WhatsApp</span>
-      </a>
-    </li>
-    <li>
-      <a href="https://www.linkedin.com/in/neelesh-asthana" target="_blank" title="LinkedIn Profile">
-        <i class="fa-brands fa-linkedin"></i>
-        <span>LinkedIn</span>
-      </a>
-    </li>
-    <li>
-      <a href="tel:+917270037919" title="Call Me">
-        <i class="fa-solid fa-phone"></i>
-        <span>Phone</span>
-      </a>
-    </li>
-  </ul>
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+<div>
+<div class="availability"><span class="dot"></span> Full Stack Developer · Building SaaS products</div>
+<h1>Hi, I'm <span class="name">Neelesh<br>Asthana.</span></h1>
+<div class="hero-role">Senior Full Stack Developer | .NET 10 | Angular 22 | Multi-Tenant SaaS Architect</div>
+<p class="hero-copy">I build scalable enterprise applications and multi-tenant SaaS platforms — from database design and backend APIs to polished frontend experiences. I enjoy solving complex engineering problems and turning product requirements into reliable software.</p>
+<div class="hero-buttons"><a class="btn btn-primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-outline" href="#contact"><i class="fa-regular fa-paper-plane"></i> Get in touch</a><a class="btn btn-outline" href="resume.pdf" download><i class="fa-solid fa-download"></i> Download CV</a></div>
+<div class="hero-meta"><div><strong>4+ years</strong>Professional experience</div><div><strong>11</strong>Live projects</div><div><strong>3</strong>Multi-tenant SaaS products</div></div>
 </div>
+<aside class="profile-card reveal"><div class="profile-mark">NA</div><h3>Neelesh Asthana</h3><p>Senior Full Stack Developer</p><div class="mini-list">
+<div class="mini-item"><i class="fa-solid fa-code"></i><span>Angular · TypeScript · .NET</span></div>
+<div class="mini-item"><i class="fa-solid fa-database"></i><span>MySQL · SQL Server · Stored Procedures</span></div>
+<div class="mini-item"><i class="fa-solid fa-cloud"></i><span>Multi-tenant SaaS · Caching · Background jobs</span></div>
+<div class="mini-item"><i class="fa-solid fa-shield-halved"></i><span>OAuth · JWT · API security concepts</span></div>
+<div class="mini-item"><i class="fa-solid fa-location-dot"></i><span>India</span></div>
+</div></aside>
+</div></section>
 
+<div class="tech-strip"><div class="container tech-strip-inner"><strong>CORE TECHNOLOGIES</strong><span>Angular 22</span><span>.NET 10</span><span>C#</span><span>MySQL</span><span>SQL Server</span><span>Redis</span><span>Jenkins</span><span>Hangfire</span></div></div>
 
+<section class="section" id="about"><div class="container">
+<div class="eyebrow">About me</div><h2 class="section-heading">Engineering reliable products,<br>not just writing code.</h2>
+<div class="about-grid"><div class="about-copy">
+<p>I'm a full-stack software developer with professional experience across enterprise application development, SaaS platforms, business workflows and integrations. My work spans frontend engineering, backend API development, database programming, performance optimization and production delivery.</p>
+<p>In my current role at Plasma Computing Group, I contribute to three multi-tenant products: C2M Console, MicoAI Launchpad and C2M Project Lifecycle Management. I work across Angular, .NET and MySQL, building product features and integrations while working within established engineering and delivery processes.</p>
+<p>I have also independently delivered a complete HRMS for a client, taking it from development through production deployment and real-world usage.</p>
+</div><div class="about-facts">
+<div class="fact"><strong>4+ yrs</strong><span>Professional experience</span></div><div class="fact"><strong>13</strong><span>Documented projects across roles</span></div><div class="fact"><strong>3</strong><span>Multi-tenant SaaS products</span></div><div class="fact"><strong>End-to-end</strong><span>Independent HRMS delivery</span></div>
+</div></div>
+</div></section>
 
-<footer>
-  © 2026 Neelesh Asthana • Senior Full Stack Engineer
-</footer>
+<section class="section" id="skills" style="background:rgba(255,255,255,.018);border-block:1px solid var(--line)"><div class="container">
+<div class="eyebrow">Technical toolkit</div><h2 class="section-heading">Skills & technologies</h2><p class="section-intro">Technologies and engineering practices used across my professional and freelance projects.</p>
+<div class="skill-groups">
+<div class="skill-card"><h3><i class="fa-solid fa-laptop-code"></i>Frontend development</h3><div class="tags"><span class="tag">Angular 22</span><span class="tag">Angular 18</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Responsive UI</span></div></div>
+<div class="skill-card"><h3><i class="fa-solid fa-server"></i>Backend development</h3><div class="tags"><span class="tag">C#</span><span class="tag">.NET 10</span><span class="tag">.NET 8</span><span class="tag">ASP.NET Core Web API</span><span class="tag">REST APIs</span><span class="tag">Controller-Service-Repository</span><span class="tag">API Versioning</span></div></div>
+<div class="skill-card"><h3><i class="fa-solid fa-database"></i>Databases & performance</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">Stored Procedures</span><span class="tag">Direct SQL</span><span class="tag">Indexing</span><span class="tag">Query Optimization</span><span class="tag">UUID Migration</span></div></div>
+<div class="skill-card"><h3><i class="fa-solid fa-gears"></i>Cloud, cache & delivery</h3><div class="tags"><span class="tag">Redis</span><span class="tag">In-Memory Cache Fallback</span><span class="tag">Hangfire</span><span class="tag">Jenkins</span><span class="tag">Git</span><span class="tag">Swagger / OpenAPI</span><span class="tag">CORS</span></div></div>
+<div class="skill-card"><h3><i class="fa-solid fa-lock"></i>Authentication & integrations</h3><div class="tags"><span class="tag">Microsoft OAuth</span><span class="tag">Google OAuth</span><span class="tag">GitHub OAuth</span><span class="tag">Stripe</span><span class="tag">MCP Server Integration</span><span class="tag">GenAI Wrapper APIs</span><span class="tag">JWT</span><span class="tag">Cookies</span></div></div>
+<div class="skill-card"><h3><i class="fa-solid fa-vial"></i>Testing & engineering</h3><div class="tags"><span class="tag">xUnit</span><span class="tag">Jasmine</span><span class="tag">Unit Testing</span><span class="tag">Multi-tenant Architecture</span><span class="tag">Role-based Access</span><span class="tag">Agile / Ticket Workflow</span></div></div>
+</div></div></section>
 
-<!-- JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<section class="section" id="experience"><div class="container">
+<div class="eyebrow">Career journey</div><h2 class="section-heading">Professional experience</h2><p class="section-intro">A progression through enterprise engineering, product development and independent delivery.</p>
+<div class="timeline">
+<article class="timeline-card reveal"><div class="timeline-head"><div><h3>Plasma Computing Group</h3><div class="role">Full Stack Developer</div></div><div class="date">23 Mar 2026 – Present</div></div><ul><li>Contributing to three multi-tenant SaaS products: C2M Console, MicoAI Launchpad and C2M Project Lifecycle Management.</li><li>Developing frontend features, backend APIs, database logic and third-party integrations using Angular 22, .NET 10 and MySQL.</li><li>Working with product capabilities including MCP server management, GenAI wrapper APIs, OAuth sign-in, subscription billing and Stripe integration.</li></ul></article>
+<article class="timeline-card reveal"><div class="timeline-head"><div><h3>Independent Freelance Project</h3><div class="role">Full Stack Developer · HRMS</div></div><div class="date">Dec 2025 – Mar 2026</div></div><ul><li>Independently developed a complete HRMS using .NET 8, Angular 18 and SQL Server.</li><li>Built Employee, Attendance, Shift, Leave, Payroll, Salary Processing, Salary Slip, Reports and employee/admin workflows.</li><li>Handled frontend, backend, database and production deployment; the system was deployed and used by company employees.</li></ul></article>
+<article class="timeline-card reveal"><div class="timeline-head"><div><h3>MaiVin Consulting Services Pvt. Ltd.</h3><div class="role">Senior Software Engineer · Project Lead</div></div><div class="date">Sep 2024 – Dec 2025</div></div><ul><li>Acted as a key technical contributor and project lead across multiple client projects.</li><li>Led a team of 6 developers; handled requirement analysis, solution design and delivery coordination.</li><li>Contributed hands-on to frontend and backend development, API integrations and architecture decisions.</li><li>Worked across five documented business applications: HRMS Platform, Sales Dashboard & Analytics, CRM System, Travel Expense Management and POS – Bill Generator.</li></ul></article>
+<article class="timeline-card reveal"><div class="timeline-head"><div><h3>Infosys Limited · Chandigarh</h3><div class="role">Software Engineer</div></div><div class="date">Oct 2022 – Sep 2024</div></div><ul><li>Developed and maintained full-stack applications using Angular, .NET Core and SQL Server.</li><li>Designed and delivered new features, resolved issues and supported frontend/backend integration.</li><li>Worked on HR Tracking System and Financial Investment Management platform.</li></ul></article>
+<article class="timeline-card reveal"><div class="timeline-head"><div><h3>Infosys Limited · Mangalore</h3><div class="role">Software Engineer Trainee</div></div><div class="date">Jul 2022 – Oct 2022</div></div><ul><li>Received hands-on full-stack development experience with Angular, .NET Core Web API, MySQL and Entity Framework.</li><li>Built training projects including QuickKart – E-commerce and TravelAway – Vacation Planner.</li></ul></article>
+</div></div></section>
+
+<section class="section" id="projects" style="background:rgba(255,255,255,.018);border-block:1px solid var(--line)"><div class="container">
+<div class="eyebrow">Selected work · 13 documented projects</div><h2 class="section-heading">Projects & product contributions</h2><p class="section-intro">13 named projects and products across Infosys, MaiVin, independent freelance delivery and Plasma Computing Group. The cards below preserve earlier portfolio projects and add the recent SaaS products and freelance HRMS.</p>
+<div class="eyebrow">Independent delivery</div><h2 class="section-heading">Three projects. Independent ownership.</h2><p class="section-intro">Full-stack development across freelance and MaiVin business applications.</p>
+<div class="ownership-showcase">
+<div class="ownership-tile"><div class="number">01</div><h3>Freelance HRMS</h3><p>Independent client delivery, from frontend and backend to database and production deployment.</p><a href="#freelance-hrms">Explore project →</a></div>
+<div class="ownership-tile"><div class="number">02</div><h3>MaiVin HRMS</h3><p>Independent full-stack development of HR workflows, payroll, attendance and documents.</p><a href="#maivin-hrms">Explore project →</a></div>
+<div class="ownership-tile"><div class="number">03</div><h3>MaiVin CRM</h3><p>Independent development of the CRM business application across UI and backend APIs.</p><a href="#maivin-crm">Explore project →</a></div></div>
+<div class="project-grid">
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-sliders"></i></div><span class="project-type">Plasma · SaaS platform</span></div><h3>C2M Console</h3><p>Multi-tenant console platform for managing companies, environments, workspaces, applications, users, roles, feeds, connectors and integrations.</p><h4>Key contributions</h4><ul><li>Developed MCP Server Management: add server endpoints and authentication details, discover tools over Streamable HTTP, save tools, activate/deactivate them and expose active tools through an API for the Agentic Flow team.</li><li>Built platform features for company, environment, workspace, application, role, user, feed, connection and connector management.</li><li>Implemented Microsoft, Google and GitHub signup/login flows, including OAuth configuration and callback/account flow.</li><li>Worked on UUID migration across unique keys, Stored Procedures, APIs and UI to support safer identification at scale in a multi-tenant product.</li><li>Worked on SQL indexing, query and Stored Procedure optimization; implemented Redis caching with in-memory fallback if Redis fails.</li><li>Worked with Hangfire scheduled/long-running jobs, Swagger, API versioning, xUnit backend tests and Jasmine frontend tests.</li><li>Used Jenkins-driven deployment workflow: code push and ticket status update trigger automated deployment jobs.</li></ul><div class="tags"><span class="tag">Angular 22</span><span class="tag">.NET 10</span><span class="tag">MySQL</span><span class="tag">MCP</span><span class="tag">Redis</span><span class="tag">Hangfire</span><span class="tag">Jenkins</span><span class="tag">xUnit</span><span class="tag">Jasmine</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div><span class="project-type">Plasma · AI product</span></div><h3>MicoAI Launchpad</h3><p>Launchpad product with Ask AI and asset management capabilities. My work focused on frontend features and API-connected workflows.</p><h4>Key contributions</h4><ul><li>Developed UI for the Launchpad and Ask AI chatbot experience.</li><li>Worked on the wrapper API that connects with GenAI services to support Ask AI functionality; GenAI provider details are not specified.</li><li>Built the Asset Management grid and add, edit, delete, search and filtering functionality.</li><li>Integrated the Asset Management grid with the C2M Console API.</li><li>Worked on data optimization and Stored Procedure optimization.</li></ul><div class="tags"><span class="tag">Angular 22</span><span class="tag">.NET 10</span><span class="tag">MySQL</span><span class="tag">GenAI Wrapper API</span><span class="tag">API Integration</span><span class="tag">SQL Optimization</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-diagram-project"></i></div><span class="project-type">Plasma · SaaS product</span></div><h3>C2M Project Lifecycle Management</h3><p>Multi-tenant project lifecycle product. My contribution covered account onboarding, user access and commercial/subscription workflows.</p><h4>Key contributions</h4><ul><li>Developed user management, account management, setup management and company registration features.</li><li>Implemented subscription and billing workflows.</li><li>Integrated Stripe payment gateway.</li><li>Implemented signup/login and account creation using Microsoft, Google and GitHub authentication.</li></ul><div class="tags"><span class="tag">Angular 22</span><span class="tag">.NET 10</span><span class="tag">MySQL</span><span class="tag">Stripe</span><span class="tag">OAuth</span><span class="tag">Subscription Billing</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-users-gear"></i></div><span class="project-type">Freelance · Independently delivered</span></div><h3 id="freelance-hrms">Human Resource Management System</h3><p>End-to-end HRMS built independently for a client, deployed to production and used by company employees.</p><h4>Key contributions</h4><ul><li>Developed Employee Management and employee portal workflows.</li><li>Built Attendance and Shift Management, Leave Management and related approval workflows.</li><li>Implemented Payroll, Salary Processing and Salary Slip generation.</li><li>Developed reports and supporting HR/admin modules.</li><li>Owned frontend, backend, database development and production deployment.</li></ul><div class="tags"><span class="tag">Angular 18</span><span class="tag">.NET 8</span><span class="tag">SQL Server</span><span class="tag">Full Stack</span><span class="tag">Production Deployment</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-chart-line"></i></div><span class="project-type">MaiVin · Business application</span></div><h3>Sales Dashboard & Analytics</h3><p>Dynamic sales dashboards designed to help stakeholders monitor business performance and make data-driven decisions.</p><h4>Project contributions</h4><ul><li>Built dashboard experiences with KPIs, charts and interactive filters.</li><li>Contributed as Lead Developer to feature delivery and business-facing analytics workflows.</li></ul><div class="tags"><span class="tag">Dashboard UI</span><span class="tag">KPIs</span><span class="tag">Charts</span><span class="tag">Filters</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-handshake"></i></div><span class="project-type">MaiVin · Business application</span></div><h3 id="maivin-crm">CRM System</h3><p>Customer relationship management system developed for business workflows.</p><h4>Project contributions</h4><ul><li>Independently developed the CRM application.</li><li>Worked across frontend, backend APIs and integration.</li></ul><div class="tags"><span class="tag">CRM</span><span class="tag">Frontend</span><span class="tag">Backend APIs</span><span class="tag">Integration</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-plane-departure"></i></div><span class="project-type">MaiVin · Business application</span></div><h3>Travel Expense Management</h3><p>Business application for employee travel expense submission, approvals and reporting.</p><h4>Project contributions</h4><ul><li>Developed expense submission and approval workflows.</li><li>Worked on reporting features and reliable handling of expense data.</li></ul><div class="tags"><span class="tag">Expense Workflows</span><span class="tag">Approvals</span><span class="tag">Reporting</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-cash-register"></i></div><span class="project-type">MaiVin · Business application</span></div><h3>POS – Bill Generator</h3><p>Point-of-sale billing solution supporting real-time billing operations in retail environments.</p><h4>Project contributions</h4><ul><li>Led UI design and implementation.</li><li>Integrated backend APIs to support billing operations.</li></ul><div class="tags"><span class="tag">POS</span><span class="tag">Billing</span><span class="tag">UI Development</span><span class="tag">API Integration</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-building"></i></div><span class="project-type">Infosys · Enterprise application</span></div><h3>HR Tracking System</h3><p>HR tracking application for a US-based brokerage, covering employee records, performance tracking and payroll-related integration.</p><h4>Project contributions</h4><ul><li>Worked as Full Stack Developer on employee information and HR workflows.</li><li>Contributed to performance tracking and payroll integration features.</li></ul><div class="tags"><span class="tag">Angular</span><span class="tag">.NET Core</span><span class="tag">SQL Server</span><span class="tag">HR Workflows</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-chart-pie"></i></div><span class="project-type">Infosys · Financial application</span></div><h3>Financial Investment Management</h3><p>Investment management platform for tracking customer portfolios and providing investment analysis.</p><h4>Project contributions</h4><ul><li>Developed full-stack features for investment management workflows.</li><li>Contributed to customer portfolio tracking and analytical capabilities.</li></ul><div class="tags"><span class="tag">Angular</span><span class="tag">.NET Core</span><span class="tag">SQL Server</span><span class="tag">Finance</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-cart-shopping"></i></div><span class="project-type">Infosys trainee · Training project</span></div><h3>QuickKart – E-commerce</h3><p>E-commerce training application covering the basic customer shopping journey.</p><h4>Project contributions</h4><ul><li>Implemented CRUD operations for customer registration and login.</li><li>Built cart management and product purchasing workflows.</li></ul><div class="tags"><span class="tag">Angular</span><span class="tag">.NET Core Web API</span><span class="tag">MySQL</span><span class="tag">CRUD</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-suitcase-rolling"></i></div><span class="project-type">Infosys trainee · Training project</span></div><h3>TravelAway – Vacation Planner</h3><p>Vacation planning and booking application for travel packages, hotels and vehicle rentals.</p><h4>Project contributions</h4><ul><li>Developed CRUD-based booking workflows for travel packages.</li><li>Worked on hotel and vehicle rental booking functionality.</li></ul><div class="tags"><span class="tag">Angular</span><span class="tag">.NET Core Web API</span><span class="tag">MySQL</span><span class="tag">Booking Workflows</span></div></article>
+
+<article class="project-card reveal"><div class="project-top"><div class="project-icon"><i class="fa-solid fa-users-gear"></i></div><span class="project-type">MaiVin · Business application</span></div><h3 id="maivin-hrms">HRMS Platform · MaiVin</h3><p>Human Resource Management System covering employee master data, attendance, payroll, leave workflows and document management.</p><h4>Project contributions</h4><ul><li>Independently developed the HRMS application.</li><li>Worked across employee, attendance, payroll, leave and document-related workflows.</li></ul><div class="tags"><span class="tag">HRMS</span><span class="tag">Employee Management</span><span class="tag">Attendance</span><span class="tag">Payroll</span><span class="tag">Leave</span></div></article>
+
+</div>
+</div></section>
+
+<section class="section" id="approach"><div class="container">
+<div class="eyebrow">How I work</div><h2 class="section-heading">Engineering mindset</h2><p class="section-intro">I care about maintainable implementation, dependable integrations and software that works in production.</p>
+<div class="process-grid">
+<div class="process-item"><i class="fa-solid fa-layer-group"></i><h3>Full-stack ownership</h3><p>Comfortable working across Angular UI, .NET APIs and database logic to deliver complete features.</p></div>
+<div class="process-item"><i class="fa-solid fa-building-shield"></i><h3>Multi-tenant thinking</h3><p>Experience with company, environment and workspace-level separation in multi-tenant products.</p></div>
+<div class="process-item"><i class="fa-solid fa-gauge-high"></i><h3>Performance focus</h3><p>Hands-on work with SQL indexing, query and Stored Procedure optimization, and caching strategies.</p></div>
+<div class="process-item"><i class="fa-solid fa-plug"></i><h3>Integration mindset</h3><p>OAuth sign-in, Stripe payments, MCP server discovery and APIs connecting product services.</p></div>
+<div class="process-item"><i class="fa-solid fa-vial-circle-check"></i><h3>Quality practices</h3><p>Experience with backend xUnit tests, frontend Jasmine tests and Swagger/OpenAPI documentation.</p></div>
+<div class="process-item"><i class="fa-solid fa-rocket"></i><h3>Production delivery</h3><p>Familiar with Jenkins-triggered deployment workflows and independently deploying a client HRMS.</p></div>
+</div></div></section>
+
+<section class="section" id="contact" style="padding-bottom:85px"><div class="container">
+<div class="eyebrow">Contact</div><h2 class="section-heading">Let's build something<br>meaningful together.</h2><p class="section-intro">Have a product idea, engineering challenge or opportunity? Feel free to reach out.</p>
+<div class="contact-wrap">
+<div class="contact-panel"><h3>Get in touch</h3><p>I'm open to connecting about full-stack engineering, SaaS product development and interesting technical challenges.</p>
+<div class="contact-list">
+<div class="contact-row"><i class="fa-solid fa-envelope"></i><a href="mailto:astha.neelesh@gmail.com">astha.neelesh@gmail.com</a></div>
+<div class="contact-row"><i class="fa-solid fa-phone"></i><a href="tel:+917270037919">+91 72700 37919</a></div>
+<div class="contact-row"><i class="fa-brands fa-linkedin-in"></i><a href="https://www.linkedin.com/in/neelesh-asthana" target="_blank" rel="noopener">linkedin.com/in/neelesh-asthana</a></div>
+<div class="contact-row"><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/917270037919" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+</div>
+<div class="contact-cta"><a class="btn btn-primary" href="mailto:astha.neelesh@gmail.com"><i class="fa-regular fa-paper-plane"></i> Email me</a><a class="btn btn-outline" href="resume.pdf" download><i class="fa-solid fa-file-arrow-down"></i> Resume PDF</a></div>
+<div class="socials"><a href="https://www.linkedin.com/in/neelesh-asthana" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="https://wa.me/917270037919" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a href="mailto:astha.neelesh@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a></div>
+</div>
+<div class="contact-panel"><h3>Core profile</h3><p>A snapshot of the areas I bring to a team.</p><div class="contact-list">
+<div class="contact-row"><i class="fa-solid fa-code"></i><span>Senior Full Stack Developer</span></div>
+<div class="contact-row"><i class="fa-solid fa-cubes"></i><span>Enterprise & multi-tenant SaaS applications</span></div>
+<div class="contact-row"><i class="fa-solid fa-laptop-code"></i><span>Angular 22 · .NET 10 · MySQL</span></div>
+<div class="contact-row"><i class="fa-solid fa-database"></i><span>SQL Server · Stored Procedures · Performance</span></div>
+<div class="contact-row"><i class="fa-solid fa-location-dot"></i><span>India</span></div>
+</div></div>
+</div></div></section>
+</main>
+<div class="floating"><a href="mailto:astha.neelesh@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a><a href="https://wa.me/917270037919" target="_blank" rel="noopener" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a href="https://www.linkedin.com/in/neelesh-asthana" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="tel:+917270037919" title="Call"><i class="fa-solid fa-phone"></i></a></div>
+<footer><div class="container footer-inner"><span>© <span id="year"></span> Neelesh Asthana. Built with purpose.</span><span>Senior Full Stack Developer · .NET · Angular · SaaS</span></div></footer>
 <script>
-AOS.init({ duration: 900, once: true });
-
-const btn = document.getElementById("themeBtn");
-function toggleTheme() {
-  document.body.classList.toggle("light");
-  const isLight = document.body.classList.contains("light");
-  btn.innerHTML = isLight
-    ? '<i class="fa-solid fa-sun"></i>'
-    : '<i class="fa-solid fa-moon"></i>';
-  localStorage.setItem("theme", isLight ? "light" : "dark");
-}
-if (localStorage.getItem("theme") === "light") {
-  document.body.classList.add("light");
-  btn.innerHTML = '<i class="fa-solid fa-sun"></i>';
-}
+const themeBtn=document.getElementById('themeBtn'),menuBtn=document.getElementById('menuBtn'),navlinks=document.getElementById('navlinks');
+if(localStorage.getItem('portfolio-theme')==='light')document.body.classList.add('light');
+function updateThemeIcon(){themeBtn.innerHTML=document.body.classList.contains('light')?'<i class="fa-solid fa-sun"></i>':'<i class="fa-solid fa-moon"></i>'}
+updateThemeIcon();themeBtn.addEventListener('click',()=>{document.body.classList.toggle('light');localStorage.setItem('portfolio-theme',document.body.classList.contains('light')?'light':'dark');updateThemeIcon()});
+menuBtn.addEventListener('click',()=>navlinks.classList.toggle('open'));navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navlinks.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script>
-
-</body>
-</html>
+</body></html>
